@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Doug &amp; Ben's Excellent Adventure</title>
+  <meta name="description" content="About Doug & Ben's Excellent Adventure, a lightweight cycling zine and ride notebook built for GitHub Pages.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="4" fill="#FFD100"/>
+          <path d="M0 24L36 8V15L0 31V24Z" fill="#111214"/>
+          <circle cx="11" cy="23" r="4.5" stroke="#111214" stroke-width="2" fill="#FAF9F5"/>
+          <circle cx="25" cy="17" r="4.5" stroke="#111214" stroke-width="2" fill="#FAF9F5"/>
+          <path d="M11 23L16 14H23L25 17" stroke="#111214" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>
+          Doug &amp; Ben's Excellent Adventure
+          <span class="brand-sub">Cycling Zine · Issue 01</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-nav">Menu</button>
+
+      <nav class="site-nav" id="primary-nav" data-site-nav aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="jonas.html">Jonas</a></li>
+          <li><a href="wout.html">Wout</a></li>
+          <li><a href="minnesota.html">Minnesota</a></li>
+          <li><a href="journal.html">Journal</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow eyebrow--dark">Colophon &amp; Notes</span>
+        <h1>About This Zine</h1>
+        <p class="lead" style="max-width:64ch;">A simple, fast, zero-build-step home on the web for following Team Visma | Lease a Bike racing and keeping track of rides across Minnesota.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid grid-2" style="gap:1.5rem;align-items:start;">
+          <article class="card card--yellow">
+            <span class="badge badge-template">Starter Intro · Edit Freely</span>
+            <h2>Welcome, Doug &amp; Ben</h2>
+            <p>This page is intentionally light and ready for your own voice—no invented bios, no clutter, and no private contact details exposed on a public site.</p>
+            <p>Whenever you're ready, swap this paragraph for a short story about how you two follow racing, favorite early-morning coffee rituals, or the next Minnesota gravel loop on the calendar.</p>
+          </article>
+
+          <article class="card card--pine">
+            <span class="badge badge-pine">How It Works</span>
+            <h2>Zero-Build-Step Stack</h2>
+            <ul style="margin:0;padding-left:1.15rem;color:var(--ink-soft);">
+              <li><strong>Plain HTML5 &amp; CSS:</strong> One shared stylesheet (<code>css/style.css</code>) inspired by crisp print cycling journals.</li>
+              <li><strong>Tiny Vanilla JS:</strong> <code>js/app.js</code> powers the mobile menu and live filter/search over <code>data/posts.json</code>.</li>
+              <li><strong>GitHub Pages Ready:</strong> Includes <code>.nojekyll</code> and clean relative links with no build pipeline or external dependencies.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="callout" style="margin-top:1.75rem;">
+          <p><strong>Privacy &amp; disclaimer:</strong> This starter package contains zero personal emails, phone numbers, or home addresses. Race stats for Jonas Vingegaard and Wout van Aert are compiled from publicly available cycling records through December 2026; this site is an independent fan and ride journal not affiliated with Team Visma | Lease a Bike.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Doug &amp; Ben's Excellent Adventure</h3>
+          <p>A zero-build-step cycling zine celebrating Team Visma | Lease a Bike racing and four-season riding across Minnesota.</p>
+        </div>
+        <div>
+          <h3>Sections</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="jonas.html">Jonas Vingegaard</a></li>
+            <li><a href="wout.html">Wout van Aert</a></li>
+            <li><a href="minnesota.html">Minnesota Cycling</a></li>
+            <li><a href="journal.html">Ride &amp; Race Journal</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Site Notes</h3>
+          <ul>
+            <li><a href="about.html">About This Zine</a></li>
+            <li><span style="color:#9ea3aa;">Static HTML / CSS / JS</span></li>
+            <li><span style="color:#9ea3aa;">GitHub Pages Ready</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Fan &amp; ride journal — unaffiliated with Team Visma | Lease a Bike.</span>
+        <span>Facts verified through Dec 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+{
+  "posts": [
+    {
+      "id": "jonas-grand-tour-trilogy-2026",
+      "date": "2026-06-02",
+      "category": "Jonas",
+      "title": "Yellow, Red, and Now Pink: Vingegaard Completes the Trilogy",
+      "author": "Doug & Ben (Starter Template)",
+      "read_time": "3 min read",
+      "starter_template": true,
+      "summary": "Starter note reflecting on Jonas Vingegaard winning the 2026 Giro d'Italia by 5:22 to join cycling's eight-rider Grand Tour triple-crown club.",
+      "body": [
+        "Five stage wins across Blockhaus, Corno alle Scale, Pila, Carì, and Piancavallo turned May in Italy into a clinic in high-mountain pacing. After taking the pink jersey on Stage 14, Jonas Vingegaard rode into Rome with a 5:22 advantage over Felix Gall.",
+        "Paired with his 2022 and 2023 Tour de France wins and the 2025 Vuelta a España, he is the eighth male rider in history to claim all three Grand Tours.",
+        "[Edit this entry in data/posts.json to add your favorite climb, tactic, or TV-watching memory from the Giro.]"
+      ],
+      "tags": ["giro", "grand-tour", "climbing", "visma"]
+    },
+    {
+      "id": "wout-paris-roubaix-2026",
+      "date": "2026-04-13",
+      "category": "Wout",
+      "title": "At Long Last, the Velodrome: Wout Wins Paris-Roubaix",
+      "author": "Doug & Ben (Starter Template)",
+      "read_time": "3 min read",
+      "starter_template": true,
+      "summary": "Starter classics dispatch on Wout van Aert out-sprinting Tadej Pogačar in the Roubaix velodrome on April 12, 2026.",
+      "body": [
+        "After years of close calls on the French cobbles, Wout van Aert finally took the cobblestone trophy in April 2026—launching his sprint in the final 200 meters inside the Roubaix velodrome ahead of Tadej Pogačar, with Jasper Stuyven in third.",
+        "Equally memorable was the dedication afterward to his late former teammate Michael Goolaerts, who died during the 2018 edition. Wout raced the fast, flat sectors on a 54T 1x chainring paired with a tight 10-28 cassette.",
+        "[Replace this note in data/posts.json with your own cobbled-classics watch-party takeaways.]"
+      ],
+      "tags": ["paris-roubaix", "monument", "cobbles", "visma"]
+    },
+    {
+      "id": "mn-twin-cities-grand-rounds-loop",
+      "date": "2026-09-20",
+      "category": "Minnesota",
+      "title": "Starter Ride Log: Chain of Lakes, Midtown Greenway & River Bluffs",
+      "author": "Doug & Ben (Starter Template)",
+      "read_time": "2 min read",
+      "starter_template": true,
+      "summary": "A ready-to-edit local loop template linking south Minneapolis lakes, the Midtown Greenway, and Mississippi River parkways.",
+      "body": [
+        "One of the best parts about riding in Minneapolis is stitching together paved corridors with almost no stoplights: start around Bde Maka Ska and Lake Harriet, cut east on the grade-separated Midtown Greenway, and roll down to the West River Parkway toward Minnehaha Falls.",
+        "Add your actual ride date, distance, wind direction, and coffee stop here whenever you log a loop together.",
+        "[Customize this entry in data/posts.json with your real mileage, favorite coffee stop, and photo notes.]"
+      ],
+      "tags": ["minneapolis", "greenway", "grand-rounds", "road"]
+    },
+    {
+      "id": "mn-gravel-st-croix-and-north-shore",
+      "date": "2026-10-08",
+      "category": "Minnesota",
+      "title": "Minnesota Gravel Checklist: Limestone, Washington County & Driftless Hills",
+      "author": "Doug & Ben (Starter Template)",
+      "read_time": "2 min read",
+      "starter_template": true,
+      "summary": "Quick starter notes comparing easy crushed-limestone rail trails with rolling St. Croix Valley and Greater MN gravel events.",
+      "body": [
+        "For mellow days, the Lake Minnetonka LRT Regional Trail (about 15 miles from Hopkins to Victoria) and the westward crushed-limestone miles of the Luce Line Trail are effortless warm-ups.",
+        "When it is time for punchy hills and longer days, riders point toward Stillwater and rural Washington County, Spring Valley's Wilder 100, Freedhem 76 near Little Falls, Le Grand du Nord out of Grand Marais, and the ultra-distance Day Across Minnesota (DAMn).",
+        "[Edit this post in data/posts.json to track which Minnesota gravel routes or events are on your wish list.]"
+      ],
+      "tags": ["gravel", "st-croix", "greater-mn", "gear"]
+    },
+    {
+      "id": "winter-base-fat-bikes-and-cx",
+      "date": "2026-12-20",
+      "category": "Wout",
+      "title": "Winter Rhythm: Fat Tires in Minnesota, Cyclocross in Belgium",
+      "author": "Doug & Ben (Starter Template)",
+      "read_time": "2 min read",
+      "starter_template": true,
+      "summary": "Starter offseason dispatch pairing Minnesota winter fat biking and trainer miles with late-December European cyclocross.",
+      "body": [
+        "Late December means two very different kinds of mud and cold: Wout van Aert back on the cyclocross circuit in Belgium (scoring podiums in Antwerp and Koksijde), and Minnesota riders swapping road slicks for studded commuter tires, groomed fat-bike loops, and indoor base miles.",
+        "With the Norpine Fat Bike Classic in Lutsen and the City of Lakes Loppet Fat Bike Race just around the corner in January, winter is its own season here—not just a waiting room for spring.",
+        "[Edit this template in data/posts.json with your own winter setup, tire choice, or favorite holiday cross race.]"
+      ],
+      "tags": ["cyclocross", "winter", "fat-bike", "base-miles"]
+    }
+  ]
+}

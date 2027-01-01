@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journal &amp; Dispatches — Doug &amp; Ben's Excellent Adventure</title>
+  <meta name="description" content="JSON-driven cycling journal covering Jonas Vingegaard, Wout van Aert, and Minnesota rides. Add new posts by editing data/posts.json.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="4" fill="#FFD100"/>
+          <path d="M0 24L36 8V15L0 31V24Z" fill="#111214"/>
+          <circle cx="11" cy="23" r="4.5" stroke="#111214" stroke-width="2" fill="#FAF9F5"/>
+          <circle cx="25" cy="17" r="4.5" stroke="#111214" stroke-width="2" fill="#FAF9F5"/>
+          <path d="M11 23L16 14H23L25 17" stroke="#111214" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>
+          Doug &amp; Ben's Excellent Adventure
+          <span class="brand-sub">Cycling Zine · Issue 01</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-nav">Menu</button>
+
+      <nav class="site-nav" id="primary-nav" data-site-nav aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="jonas.html">Jonas</a></li>
+          <li><a href="wout.html">Wout</a></li>
+          <li><a href="minnesota.html">Minnesota</a></li>
+          <li><a href="journal.html" aria-current="page">Journal</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow eyebrow--dark">Dispatches · JSON Powered</span>
+        <h1>Ride &amp; Race Journal</h1>
+        <p class="lead" style="max-width:62ch;">Every entry below is loaded from a single file: <code>data/posts.json</code>. Click <em>Read dispatch</em> to expand any note, or add new objects to the JSON array to publish more posts.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="controls-bar" role="region" aria-label="Filter, search, and sort dispatches">
+          <div class="filter-pills" role="group" aria-label="Category filters">
+            <button class="pill-btn is-active" type="button" data-filter="All" aria-pressed="true">All</button>
+            <button class="pill-btn" type="button" data-filter="Jonas" aria-pressed="false">Jonas</button>
+            <button class="pill-btn" type="button" data-filter="Wout" aria-pressed="false">Wout</button>
+            <button class="pill-btn" type="button" data-filter="Minnesota" aria-pressed="false">Minnesota</button>
+          </div>
+          <div class="search-controls">
+            <label class="sr-only" for="journal-search">Search dispatches</label>
+            <input class="search-input" id="journal-search" type="search" placeholder="Search title, body, tags…" data-dispatch-search>
+            <label class="sr-only" for="journal-sort">Sort order</label>
+            <select class="sort-select" id="journal-sort" data-dispatch-sort>
+              <option value="newest">Newest first</option>
+              <option value="oldest">Oldest first</option>
+            </select>
+          </div>
+        </div>
+
+        <p class="status-note" data-dispatch-status aria-live="polite">Loading dispatches…</p>
+        <div class="grid grid-2" data-dispatch-feed></div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="callout callout--yellow">
+          <p><strong>Adding a new post:</strong> Open <code>data/posts.json</code>, copy one existing entry object, give it a unique <code>id</code>, update <code>date</code> (<code>YYYY-MM-DD</code>), <code>category</code> (<code>"Jonas"</code>, <code>"Wout"</code>, or <code>"Minnesota"</code>), <code>title</code>, <code>summary</code>, <code>body</code> (array of paragraphs), and <code>tags</code>, then set <code>"starter_template": false</code>. See <code>README.md</code> for a ready-to-copy snippet.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Doug &amp; Ben's Excellent Adventure</h3>
+          <p>A zero-build-step cycling zine celebrating Team Visma | Lease a Bike racing and four-season riding across Minnesota.</p>
+        </div>
+        <div>
+          <h3>Sections</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="jonas.html">Jonas Vingegaard</a></li>
+            <li><a href="wout.html">Wout van Aert</a></li>
+            <li><a href="minnesota.html">Minnesota Cycling</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Site Notes</h3>
+          <ul>
+            <li><a href="about.html">About This Zine</a></li>
+            <li><span style="color:#9ea3aa;">Static HTML / CSS / JS</span></li>
+            <li><span style="color:#9ea3aa;">GitHub Pages Ready</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Fan &amp; ride journal — unaffiliated with Team Visma | Lease a Bike.</span>
+        <span>Facts verified through Dec 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
